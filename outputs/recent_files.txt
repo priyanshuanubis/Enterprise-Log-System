@@ -1,0 +1,4 @@
+data/tips.csv
+data/2016-weather-data-seattle.csv
+data/Apache_2k.log
+data/nginx_logs
